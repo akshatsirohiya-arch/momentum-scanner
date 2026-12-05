@@ -1,27 +1,31 @@
 Rank,Ticker,Chart,hh,hl,trend_structure,trend_score,current_price,high_6m,low_6m,pct_from_6m_high,RVOL,Velocity %,momentum_score,sector,industry,market_cap,rev_growth_pct,earnings_growth_pct,profit_margin_pct,trailing_pe,forward_pe,analyst_rec,short_ratio,fund_score,rvol_score,composite
-1,BIII,https://www.tradingview.com/symbols/BIII/,True,True,STRONG UPTREND,10,10.31,10.31,9.94,0.0,2.99,5.6,1.0,Financial Services,Shell Companies,237130016,,,,,,,0.0,5,7.5,6.2
-2,CBNA,https://www.tradingview.com/symbols/CBNA/,True,True,STRONG UPTREND,10,51.67,54.11,36.0,-4.5,0.76,64.8,1.3,Financial Services,Banks - Regional,339049088,68.7,132.3,43.9,10.4,11.4,,6.7,9,1.9,6.0
-3,INFU,https://www.tradingview.com/symbols/INFU/,True,True,STRONG UPTREND,10,14.93,15.47,8.63,-3.5,0.95,114.6,2.3,Healthcare,Medical Devices,299099968,3.0,36.4,6.5,33.9,26.7,1.0,4.0,7,2.4,6.0
-4,FMBM,https://www.tradingview.com/symbols/FMBM/,True,True,STRONG UPTREND,10,47.8,48.9,33.12,-2.2,2.0,50.1,1.0,Financial Services,Banks - Regional,171572416,7.9,-9.8,24.6,12.2,,,,5,5.0,5.8
-5,GRX,https://www.tradingview.com/symbols/GRX/,True,True,STRONG UPTREND,10,10.31,10.76,8.57,-4.2,0.77,27.6,1.0,Financial Services,Asset Management,149956208,,,,18.1,,,0.3,5,1.9,5.1
-6,ACU,https://www.tradingview.com/symbols/ACU/,True,True,STRONG UPTREND,8,66.83,72.21,42.0,-7.5,0.62,92.3,1.8,Consumer Defensive,Household & Personal Products,265164400,18.2,73.9,5.1,24.3,,,1.9,7,1.6,5.0
-7,COSO,https://www.tradingview.com/symbols/COSO/,True,True,STRONG UPTREND,8,26.97,29.34,25.4,-8.1,0.64,10.2,1.0,Financial Services,Banks - Regional,314833152,22.5,31.5,32.9,11.5,10.5,,3.3,8,1.6,5.0
-8,LAW,https://www.tradingview.com/symbols/LAW/,True,True,STRONG UPTREND,8,6.16,6.69,3.26,-7.9,1.72,103.1,2.1,Technology,Software - Application,404638848,10.8,,-18.5,,-231.0,,5.6,4,4.3,5.0
-9,TBI,https://www.tradingview.com/symbols/TBI/,True,True,STRONG UPTREND,8,11.46,13.59,6.11,-15.7,1.14,99.1,2.0,Industrials,Staffing & Employment Services,349350944,20.7,,-2.6,,13.3,,1.5,5,2.8,4.9
-10,AVBC,https://www.tradingview.com/symbols/AVBC/,True,True,STRONG UPTREND,8,20.98,23.94,18.75,-12.3,0.88,21.4,1.0,Financial Services,Banks - Regional,377336448,17.1,,24.0,14.4,13.7,,4.5,7,2.2,4.9
-11,HBB,https://www.tradingview.com/symbols/HBB/,True,True,STRONG UPTREND,8,30.5,39.82,18.56,-23.4,0.63,111.1,2.2,Consumer Cyclical,"Furnishings, Fixtures & Appliances",409893472,5.6,116.7,9.6,6.9,19.1,,7.1,6,1.6,4.9
-12,JILL,https://www.tradingview.com/symbols/JILL/,True,True,STRONG UPTREND,8,19.36,25.14,11.88,-23.0,0.74,105.1,2.1,Consumer Cyclical,Apparel Retail,287747232,0.5,61.0,4.6,10.9,7.8,,3.8,6,1.9,4.9
-13,CHPT,https://www.tradingview.com/symbols/CHPT/,True,True,STRONG UPTREND,8,8.44,12.97,5.07,-34.9,0.9,118.2,2.4,Consumer Cyclical,Specialty Retail,226616720,14.3,,-33.1,,-8.1,,6.5,4,2.2,4.6
-14,FCBM,https://www.tradingview.com/symbols/FCBM/,True,True,STRONG UPTREND,8,13.13,14.0,12.17,-6.2,0.47,8.8,1.0,Financial Services,Banks - Regional,407947168,23.1,,17.6,14.9,9.4,,1.5,6,1.2,4.5
-15,GTE,https://www.tradingview.com/symbols/GTE/,True,True,STRONG UPTREND,8,9.2,11.94,5.65,-22.9,0.53,94.6,1.9,Energy,Oil & Gas E&P,325512672,12.8,,-42.3,,-4.2,1.83,1.3,5,1.3,4.5
-16,MPV,https://www.tradingview.com/symbols/MPV/,True,True,STRONG UPTREND,8,14.79,17.2,14.38,-14.0,0.95,6.0,1.0,Financial Services,Asset Management,159617488,-5.5,,46.4,9.5,20.5,,0.9,4,2.4,4.3
-17,BGR,https://www.tradingview.com/symbols/BGR/,True,True,STRONG UPTREND,8,16.99,18.98,14.07,-10.5,0.56,35.5,1.0,Financial Services,Asset Management,432500352,-5.8,312.2,721.4,4.6,,,0.3,5,1.4,4.3
-18,EVI,https://www.tradingview.com/symbols/EVI/,True,False,UPTREND,6,20.79,24.0,12.75,-13.4,1.05,75.6,1.5,Industrials,Industrial Distribution,305206560,4.3,118.2,2.2,33.0,18.9,,1.4,6,2.6,4.2
-19,XFLH,https://www.tradingview.com/symbols/XFLH/,True,True,STRONG UPTREND,8,10.19,10.9,9.96,-6.5,0.01,5.1,1.0,Financial Services,Shell Companies,137425344,,,,59.9,,,0.1,5,1.0,4.2
-20,HVT,https://www.tradingview.com/symbols/HVT/,True,False,UPTREND,6,23.2,30.18,21.87,-23.1,1.13,20.7,1.0,Consumer Cyclical,Home Improvement Retail,361772128,4.5,39.3,3.1,15.7,11.6,,,6,2.8,4.1
-21,RLGT,https://www.tradingview.com/symbols/RLGT/,True,False,UPTREND,6,10.04,10.25,8.05,-2.0,0.56,8.9,1.0,Industrials,Integrated Freight & Logistics,471675424,23.4,374.2,2.4,19.7,17.0,,2.9,7,1.4,4.0
-22,COPL,https://www.tradingview.com/symbols/COPL/,True,True,STRONG UPTREND,8,10.7,11.52,10.4,-7.1,0.01,6.2,1.0,Financial Services,Shell Companies,115866800,,-64.5,,51.0,,,0.2,4,1.0,4.0
-23,MED,https://www.tradingview.com/symbols/MED/,True,True,STRONG UPTREND,8,11.59,13.63,9.39,-15.0,0.95,27.0,1.0,Consumer Cyclical,Personal Services,129606304,-19.4,,-13.6,,-289.8,,9.9,2,2.4,3.9
-24,EAF,https://www.tradingview.com/symbols/EAF/,True,True,STRONG UPTREND,8,7.56,12.69,5.1,-40.4,0.51,65.7,1.3,Industrials,Electrical Equipment & Parts,203344880,-2.7,,-38.4,,-2.3,,2.2,2,1.3,3.8
-25,XYF,https://www.tradingview.com/symbols/XYF/,True,False,UPTREND,6,5.1,5.8,4.36,-12.1,1.35,27.9,1.0,Financial Services,Credit Services,185234992,-60.7,,-0.4,,13.8,,0.8,2,3.4,3.4
-26,AMWL,https://www.tradingview.com/symbols/AMWL/,True,False,UPTREND,6,11.12,15.16,8.06,-26.6,0.72,62.9,1.3,Healthcare,Health Information Services,191490240,-13.0,,-27.0,,-10.2,,1.9,2,1.8,3.2
+1,BIII,https://www.tradingview.com/symbols/BIII/,True,True,STRONG UPTREND,10,10.31,10.31,9.94,0.0,3.12,5.8,1.0,Financial Services,Shell Companies,237130016,,,,,,,0.0,5,7.8,6.3
+2,INFU,https://www.tradingview.com/symbols/INFU/,True,True,STRONG UPTREND,10,15.2,15.47,8.63,-1.7,1.21,114.5,2.3,Healthcare,Medical Devices,304509024,3.0,36.4,6.5,34.5,27.1,1.0,4.0,7,3.0,6.1
+3,CBNA,https://www.tradingview.com/symbols/CBNA/,True,True,STRONG UPTREND,10,51.6,54.11,36.0,-4.6,0.78,63.7,1.3,Financial Services,Banks - Regional,338589760,68.7,132.3,43.9,10.3,11.4,,6.7,9,2.0,6.0
+4,LAW,https://www.tradingview.com/symbols/LAW/,True,True,STRONG UPTREND,10,6.38,6.69,3.26,-4.6,1.97,105.3,2.1,Technology,Software - Application,419090272,10.8,,-18.5,,-239.2,,5.6,4,4.9,5.8
+5,FMBM,https://www.tradingview.com/symbols/FMBM/,True,True,STRONG UPTREND,10,48.24,48.9,33.12,-1.3,1.52,50.1,1.0,Financial Services,Banks - Regional,173151744,7.9,-9.8,24.6,12.2,,,,5,3.8,5.5
+6,GNE,https://www.tradingview.com/symbols/GNE/,True,True,STRONG UPTREND,10,18.78,19.53,13.29,-3.9,1.46,64.7,1.3,Utilities,Utilities - Regulated Electric,491578176,-8.0,59.5,5.9,15.1,,,5.3,4,3.6,5.4
+7,CHPT,https://www.tradingview.com/symbols/CHPT/,True,True,STRONG UPTREND,8,9.4,13.03,5.07,-27.9,2.36,121.3,2.4,Consumer Cyclical,Specialty Retail,252393040,14.3,,-33.1,,-11.7,3.0,6.5,4,5.9,5.4
+8,JACS,https://www.tradingview.com/symbols/JACS/,True,True,STRONG UPTREND,10,10.94,11.11,10.61,-1.5,1.33,5.0,1.0,Financial Services,Shell Companies,323714592,,-14.9,,39.1,,,0.0,4,3.3,5.2
+9,GRX,https://www.tradingview.com/symbols/GRX/,True,True,STRONG UPTREND,10,10.39,10.76,8.65,-3.4,0.82,27.3,1.0,Financial Services,Asset Management,151119776,,,,18.2,,,0.3,5,2.0,5.2
+10,ACU,https://www.tradingview.com/symbols/ACU/,True,True,STRONG UPTREND,8,67.14,72.21,42.0,-7.0,0.86,91.0,1.8,Consumer Defensive,Household & Personal Products,266394400,18.2,73.9,5.1,24.4,,,1.9,7,2.1,5.1
+11,AVBC,https://www.tradingview.com/symbols/AVBC/,True,True,STRONG UPTREND,8,21.22,23.94,18.89,-11.3,1.37,20.1,1.0,Financial Services,Banks - Regional,381652992,17.1,,24.0,14.5,13.8,,4.5,7,3.4,5.1
+12,COSO,https://www.tradingview.com/symbols/COSO/,True,True,STRONG UPTREND,8,26.95,29.34,25.79,-8.1,0.66,9.6,1.0,Financial Services,Banks - Regional,314599712,22.5,31.5,32.9,11.3,10.5,,3.3,8,1.7,5.0
+13,HBB,https://www.tradingview.com/symbols/HBB/,True,True,STRONG UPTREND,8,31.38,39.82,18.56,-21.2,0.81,108.6,2.2,Consumer Cyclical,"Furnishings, Fixtures & Appliances",421719904,5.6,116.7,9.6,7.1,19.6,,7.1,6,2.0,5.0
+14,TBI,https://www.tradingview.com/symbols/TBI/,True,True,STRONG UPTREND,8,11.63,13.59,6.11,-14.4,1.29,98.7,2.0,Industrials,Staffing & Employment Services,354533312,20.7,,-2.6,,13.5,,1.5,5,3.2,4.9
+15,JILL,https://www.tradingview.com/symbols/JILL/,True,True,STRONG UPTREND,8,18.71,25.14,11.88,-25.6,0.85,100.8,2.0,Consumer Cyclical,Apparel Retail,278086272,0.5,61.0,4.6,10.4,7.5,,3.8,6,2.1,4.9
+16,ACCO,https://www.tradingview.com/symbols/ACCO/,True,True,STRONG UPTREND,8,5.4,5.77,3.68,-6.4,1.22,70.2,1.4,Industrials,Business Equipment & Supplies,498644160,-0.9,200.0,4.2,7.7,5.6,,4.5,4,3.0,4.6
+17,FCBM,https://www.tradingview.com/symbols/FCBM/,True,True,STRONG UPTREND,8,13.02,14.0,12.17,-7.0,0.5,8.7,1.0,Financial Services,Banks - Regional,404529472,23.1,,17.6,14.8,9.3,,1.5,6,1.2,4.5
+18,GTE,https://www.tradingview.com/symbols/GTE/,True,True,STRONG UPTREND,8,9.2,11.94,5.65,-22.9,0.5,94.3,1.9,Energy,Oil & Gas E&P,325512672,12.8,,-42.3,,-4.2,1.83,1.3,5,1.2,4.5
+19,MPV,https://www.tradingview.com/symbols/MPV/,True,True,STRONG UPTREND,8,14.88,17.2,14.38,-13.5,1.05,5.4,1.0,Financial Services,Asset Management,160588784,-5.5,,46.4,9.3,20.7,,0.9,4,2.6,4.4
+20,EVI,https://www.tradingview.com/symbols/EVI/,True,False,UPTREND,6,21.39,24.0,12.75,-10.9,1.17,77.9,1.6,Industrials,Industrial Distribution,314014816,4.3,118.2,2.2,35.1,19.4,,1.4,6,2.9,4.3
+21,BGR,https://www.tradingview.com/symbols/BGR/,True,True,STRONG UPTREND,8,16.91,18.98,14.07,-10.9,0.54,35.2,1.0,Financial Services,Asset Management,430463872,-5.8,312.2,721.4,4.6,,,0.3,5,1.4,4.3
+22,HVT,https://www.tradingview.com/symbols/HVT/,True,False,UPTREND,6,23.19,30.18,21.87,-23.2,1.2,18.2,1.0,Consumer Cyclical,Home Improvement Retail,361616192,4.5,39.3,3.1,15.7,11.6,,,6,3.0,4.2
+23,XFLH,https://www.tradingview.com/symbols/XFLH/,True,True,STRONG UPTREND,8,10.19,10.9,9.96,-6.5,0.02,5.1,1.0,Financial Services,Shell Companies,137425344,,,,59.9,,,0.1,5,1.0,4.2
+24,RLGT,https://www.tradingview.com/symbols/RLGT/,True,False,UPTREND,6,10.11,10.25,8.05,-1.4,0.63,9.6,1.0,Industrials,Integrated Freight & Logistics,474963968,23.4,374.2,2.4,20.2,17.1,,2.9,7,1.6,4.1
+25,COPL,https://www.tradingview.com/symbols/COPL/,True,True,STRONG UPTREND,8,10.73,11.52,10.4,-6.9,0.03,6.3,1.0,Financial Services,Shell Companies,116191656,,-64.5,,51.1,,,0.2,4,1.0,4.0
+26,MED,https://www.tradingview.com/symbols/MED/,True,True,STRONG UPTREND,8,11.38,13.63,9.39,-16.5,1.0,27.3,1.0,Consumer Cyclical,Personal Services,127257952,-19.4,,-13.6,,-284.5,,9.9,2,2.5,3.9
+27,EAF,https://www.tradingview.com/symbols/EAF/,True,True,STRONG UPTREND,8,7.64,12.69,5.1,-39.8,0.55,67.4,1.3,Industrials,Electrical Equipment & Parts,205496688,-2.7,,-38.4,,-2.3,,2.2,2,1.4,3.8
+28,XYF,https://www.tradingview.com/symbols/XYF/,True,False,UPTREND,6,5.14,5.8,4.36,-11.4,1.41,27.8,1.0,Financial Services,Credit Services,186687824,-60.7,,-0.4,,13.9,,0.8,2,3.5,3.5
+29,AMWL,https://www.tradingview.com/symbols/AMWL/,True,False,UPTREND,6,11.1,15.16,8.06,-26.8,0.77,60.0,1.2,Healthcare,Health Information Services,191145840,-13.0,,-27.0,,-10.2,,1.9,2,1.9,3.2
+30,DNA,https://www.tradingview.com/symbols/DNA/,True,False,UPTREND,6,7.27,18.22,6.47,-60.1,0.71,31.9,1.0,Healthcare,Biotechnology,471220512,-5.7,,-192.0,,-2.5,,3.6,2,1.8,3.1
