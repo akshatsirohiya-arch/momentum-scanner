@@ -1,20 +1,14 @@
 Rank,Ticker,Chart,hh,hl,trend_structure,trend_score,current_price,high_6m,low_6m,pct_from_6m_high,RVOL,Velocity %,momentum_score,sector,industry,market_cap,rev_growth_pct,earnings_growth_pct,profit_margin_pct,trailing_pe,forward_pe,analyst_rec,short_ratio,fund_score,rvol_score,composite
-1,ESTC,https://www.tradingview.com/symbols/ESTC/,False,True,BASING,4,78.86,108.0,53.04,-27.0,1.38,95.9,1.9,Technology,Software - Application,8335447040,17.1,,22.8,21.3,19.8,1.93,2.0,8,3.4,4.2
-2,BAM,https://www.tradingview.com/symbols/BAM/,False,True,BASING,4,50.98,55.9,42.78,-8.8,0.86,18.6,1.0,Financial Services,Asset Management,81459830784,71.6,272.7,71.2,16.9,23.5,2.21,8.2,9,2.1,3.9
-3,LLY,https://www.tradingview.com/symbols/LLY/,False,True,BASING,4,1369.98,1475.25,1076.37,-7.1,0.97,42.5,1.0,Healthcare,Drug Manufacturers - General,1220302864384,38.6,16.3,31.9,44.5,26.9,1.62,2.4,9,2.4,3.9
-4,NUE,https://www.tradingview.com/symbols/NUE/,False,True,BASING,4,252.93,287.7,214.1,-12.1,0.81,15.4,1.0,Basic Materials,Steel,56895127552,32.0,120.5,9.3,16.3,10.5,1.47,2.8,9,2.0,3.9
-5,UNP,https://www.tradingview.com/symbols/UNP/,False,True,BASING,4,284.58,313.05,252.85,-9.1,0.87,14.2,1.0,Industrials,Railroads,169111781376,15.3,15.9,28.9,22.2,19.7,1.8,9.7,8,2.2,3.7
-6,TOST,https://www.tradingview.com/symbols/TOST/,False,True,BASING,4,32.41,37.2,23.79,-12.9,0.81,39.8,1.0,Technology,Software - Infrastructure,18830209024,21.3,80.2,7.7,35.6,18.3,1.94,3.1,8,2.0,3.7
-7,RS,https://www.tradingview.com/symbols/RS/,False,True,BASING,4,394.43,453.56,365.55,-13.0,0.95,16.3,1.0,Basic Materials,Steel,20093018112,42.8,118.4,6.4,18.4,14.1,2.56,3.9,8,2.4,3.7
-8,OMC,https://www.tradingview.com/symbols/OMC/,False,True,BASING,4,91.79,96.6,69.57,-5.0,0.99,28.0,1.0,Communication Services,Advertising Agencies,25044668416,59.1,36.0,2.8,92.7,8.3,2.08,8.8,8,2.5,3.7
-9,CKX,https://www.tradingview.com/symbols/CKX/,False,True,BASING,4,14.45,24.74,10.27,-41.6,0.06,41.5,1.0,Energy,Oil & Gas E&P,29667714,35.0,170.3,411.5,9.8,,,0.1,9,1.0,3.6
-10,TREX,https://www.tradingview.com/symbols/TREX/,False,True,BASING,4,51.45,60.21,41.7,-14.5,1.01,28.2,1.0,Industrials,Building Products & Equipment,5141753344,26.0,7.5,13.9,29.7,24.7,1.75,3.9,7,2.5,3.6
-11,WST,https://www.tradingview.com/symbols/WST/,False,True,BASING,4,365.01,437.99,321.53,-16.7,1.19,32.7,1.0,Healthcare,Medical Instruments & Supplies,25426976768,8.7,57.3,18.8,42.5,35.1,1.35,2.5,7,3.0,3.6
-12,TP,https://www.tradingview.com/symbols/TP/,False,True,BASING,4,8.5,12.14,6.1,-30.0,0.15,23.4,1.0,Technology,Software - Infrastructure,108623768,90.3,522.8,13.4,14.9,11.3,1.0,1.5,9,1.0,3.6
-13,COSO,https://www.tradingview.com/symbols/COSO/,False,True,BASING,4,25.98,29.34,25.82,-11.4,0.74,6.8,1.0,Financial Services,Banks - Regional,303276448,22.5,31.5,32.9,10.9,10.1,,4.2,8,1.9,3.6
-14,SPGI,https://www.tradingview.com/symbols/SPGI/,False,True,BASING,4,460.61,484.95,370.21,-5.0,0.8,26.8,1.0,Financial Services,Financial Data & Stock Exchanges,133530836992,6.8,10.1,30.6,27.5,22.8,1.33,5.8,7,2.0,3.5
-15,WKC,https://www.tradingview.com/symbols/WKC/,False,True,BASING,4,35.43,40.93,30.2,-13.4,0.92,16.9,1.0,Energy,Oil & Gas Refining & Marketing,1812301952,41.3,52.2,-0.4,,13.2,,11.4,7,2.3,3.5
-16,AJG,https://www.tradingview.com/symbols/AJG/,False,True,BASING,4,278.65,297.22,207.03,-6.2,0.73,38.9,1.0,Financial Services,Insurance Brokers,71450042368,20.9,49.0,10.8,42.5,18.8,2.09,4.7,7,1.8,3.4
-17,QSR,https://www.tradingview.com/symbols/QSR/,False,True,BASING,4,78.67,81.92,69.03,-4.0,0.78,7.5,1.0,Consumer Cyclical,Restaurants,36007546880,3.1,61.5,15.3,17.3,17.8,1.89,5.4,7,2.0,3.4
-18,GFF,https://www.tradingview.com/symbols/GFF/,False,True,BASING,4,98.07,109.36,85.73,-10.3,0.68,25.0,1.0,Industrials,Building Products & Equipment,4410944512,3.2,340.2,17.4,18.9,14.6,1.14,3.9,7,1.7,3.4
-19,GENC,https://www.tradingview.com/symbols/GENC/,False,True,BASING,4,17.56,20.19,14.15,-13.0,0.56,34.0,1.0,Industrials,Farm & Heavy Construction Machinery,257389232,25.3,48.5,13.5,17.2,20.7,,2.1,7,1.4,3.3
+1,LLY,https://www.tradingview.com/symbols/LLY/,False,True,BASING,4,1374.86,1475.25,1076.37,-6.8,0.96,43.0,1,Healthcare,Drug Manufacturers - General,1224649736192,38.6,16.3,31.9,44.6,27.0,1.62,2.4,9,2.4,3.9
+2,BAM,https://www.tradingview.com/symbols/BAM/,False,True,BASING,4,51.21,55.9,42.78,-8.4,0.86,18.7,1,Financial Services,Asset Management,81827340288,71.6,272.7,71.2,17.1,23.6,2.21,8.2,9,2.1,3.9
+3,NUE,https://www.tradingview.com/symbols/NUE/,False,True,BASING,4,251.41,287.7,214.1,-12.6,0.85,15.7,1,Basic Materials,Steel,56553218048,32.0,120.5,9.3,16.0,10.4,1.47,2.8,9,2.1,3.9
+4,COSO,https://www.tradingview.com/symbols/COSO/,False,True,BASING,4,25.83,29.34,25.63,-12.0,0.94,6.1,1,Financial Services,Banks - Regional,301525408,22.5,31.5,32.9,10.8,10.0,1.33,4.2,9,2.3,3.9
+5,OMC,https://www.tradingview.com/symbols/OMC/,False,True,BASING,4,89.95,96.6,69.57,-6.9,1.01,28.1,1,Communication Services,Advertising Agencies,24542627840,59.1,36.0,2.8,90.9,8.2,2.08,8.8,8,2.5,3.8
+6,RS,https://www.tradingview.com/symbols/RS/,False,True,BASING,4,390.54,453.56,365.55,-13.9,1.0,16.2,1,Basic Materials,Steel,19894855680,42.8,118.4,6.4,18.2,14.0,2.56,3.9,8,2.5,3.8
+7,WST,https://www.tradingview.com/symbols/WST/,False,True,BASING,4,366.52,437.99,321.53,-16.3,1.26,31.8,1,Healthcare,Medical Instruments & Supplies,25532164096,8.7,57.3,18.8,42.7,35.3,1.29,2.5,7,3.1,3.7
+8,TP,https://www.tradingview.com/symbols/TP/,False,True,BASING,4,8.55,12.14,6.1,-29.6,0.06,23.3,1,Technology,Software - Infrastructure,109264016,90.3,522.8,13.4,14.5,11.4,1.0,1.5,9,1.0,3.6
+9,SPGI,https://www.tradingview.com/symbols/SPGI/,False,True,BASING,4,459.89,484.95,370.21,-5.2,0.83,26.6,1,Financial Services,Financial Data & Stock Exchanges,133322113024,6.8,10.1,30.6,27.5,22.8,1.33,5.8,7,2.1,3.5
+10,QSR,https://www.tradingview.com/symbols/QSR/,False,True,BASING,4,79.83,81.92,69.03,-2.6,0.88,7.9,1,Consumer Cyclical,Restaurants,36538482688,3.1,61.5,15.3,17.5,18.1,1.89,5.4,7,2.2,3.5
+11,TREX,https://www.tradingview.com/symbols/TREX/,False,True,BASING,4,53.36,60.21,41.7,-11.4,1.0,29.1,1,Industrials,Building Products & Equipment,5332632576,26.0,7.5,13.9,30.8,25.6,1.75,3.9,7,2.5,3.5
+12,WKC,https://www.tradingview.com/symbols/WKC/,False,True,BASING,4,35.16,40.93,30.2,-14.1,0.92,15.5,1,Energy,Oil & Gas Refining & Marketing,1798491008,41.3,52.2,-0.4,,13.1,,11.4,7,2.3,3.5
+13,GFF,https://www.tradingview.com/symbols/GFF/,False,True,BASING,4,99.17,109.36,85.73,-9.3,0.79,25.0,1,Industrials,Building Products & Equipment,4460419584,3.2,340.2,17.4,19.1,14.8,1.14,3.9,7,2.0,3.4
