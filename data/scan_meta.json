@@ -1,11 +1,11 @@
 {
-  "scan_date": "December 17, 2026",
-  "scan_time": "02:57",
+  "scan_date": "December 18, 2026",
+  "scan_time": "01:52",
   "universe_size": 3245,
-  "valid_tickers": 3120,
-  "prefiltered": 401,
-  "main_count": 250,
-  "basing_count": 11,
-  "spec_count": 26,
-  "elapsed_seconds": 138.7
+  "valid_tickers": 3117,
+  "prefiltered": 43,
+  "main_count": 0,
+  "basing_count": 0,
+  "spec_count": 0,
+  "elapsed_seconds": 102.1
 }
