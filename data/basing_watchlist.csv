@@ -1,14 +1,12 @@
 Rank,Ticker,Chart,hh,hl,trend_structure,trend_score,current_price,high_6m,low_6m,pct_from_6m_high,RVOL,Velocity %,momentum_score,sector,industry,market_cap,rev_growth_pct,earnings_growth_pct,profit_margin_pct,trailing_pe,forward_pe,analyst_rec,short_ratio,fund_score,rvol_score,composite
-1,IOT,https://www.tradingview.com/symbols/IOT/,False,True,BASING,4,44.55,45.32,31.31,-1.7,0.64,32.0,1.0,Technology,Software - Infrastructure,26173114368,30.1,800.1,6.9,202.5,48.0,1.52,6.0,9,1.6,3.8
-2,BB,https://www.tradingview.com/symbols/BB/,False,True,BASING,4,14.46,14.67,7.46,-1.4,1.45,29.8,1.0,Technology,Software - Infrastructure,8444959232,15.4,50.0,13.5,111.2,61.3,3.0,2.8,7,3.6,3.8
-3,NUE,https://www.tradingview.com/symbols/NUE/,False,True,BASING,4,278.15,287.7,214.1,-3.3,0.52,18.4,1.0,Basic Materials,Steel,62568222720,32.0,120.5,9.3,17.7,11.1,1.47,3.6,9,1.3,3.7
-4,HAFN,https://www.tradingview.com/symbols/HAFN/,False,True,BASING,4,9.15,11.11,6.15,-17.7,0.61,74.2,1.5,Industrials,Marine Shipping,4898279936,17.8,88.9,26.6,6.3,12.9,,1.5,8,1.5,3.7
-5,HNI,https://www.tradingview.com/symbols/HNI/,False,True,BASING,4,50.25,52.58,37.39,-4.4,0.53,36.5,1.0,Consumer Cyclical,"Furnishings, Fixtures & Appliances",3631734272,132.9,39.8,1.0,167.5,10.7,1.0,7.8,9,1.3,3.7
-6,J,https://www.tradingview.com/symbols/J/,False,True,BASING,4,143.87,161.62,121.75,-11.0,0.68,27.9,1.0,Industrials,Engineering & Construction,16688960512,49.4,51.8,2.4,42.8,15.3,,3.6,8,1.7,3.6
-7,TP,https://www.tradingview.com/symbols/TP/,False,True,BASING,4,9.5,12.14,6.1,-21.7,0.45,31.7,1.0,Technology,Software - Infrastructure,121404464,90.3,522.8,13.4,16.1,12.7,,1.6,8,1.1,3.5
-8,RS,https://www.tradingview.com/symbols/RS/,False,True,BASING,4,410.62,453.56,365.55,-9.5,0.55,14.4,1.0,Basic Materials,Steel,20917768192,42.8,118.4,6.4,19.1,14.1,2.56,4.3,8,1.4,3.5
-9,GRMN,https://www.tradingview.com/symbols/GRMN/,False,True,BASING,4,287.82,311.88,229.61,-7.7,0.61,17.9,1.0,Technology,Scientific & Technical Instruments,55461560320,12.2,34.6,25.6,27.6,25.1,2.44,5.6,7,1.5,3.4
-10,WWW,https://www.tradingview.com/symbols/WWW/,False,True,BASING,4,22.81,26.95,15.88,-15.4,0.55,66.1,1.3,Consumer Cyclical,Footwear & Accessories,1872400640,7.5,160.9,7.5,12.8,11.7,1.82,3.1,7,1.4,3.4
-11,TREX,https://www.tradingview.com/symbols/TREX/,False,True,BASING,4,50.35,60.21,41.7,-16.4,0.61,32.9,1.0,Industrials,Building Products & Equipment,5031822336,26.0,7.5,13.9,29.1,24.1,1.65,5.5,7,1.5,3.4
-12,RACE,https://www.tradingview.com/symbols/RACE/,False,True,BASING,4,411.61,437.15,356.32,-5.8,0.47,9.2,1.0,Consumer Cyclical,Auto Manufacturers,72027627520,7.4,14.0,22.5,37.2,33.3,1.58,6.1,7,1.2,3.3
-13,AVNT,https://www.tradingview.com/symbols/AVNT/,False,True,BASING,4,39.41,48.76,34.49,-19.2,0.5,30.4,1.0,Basic Materials,Specialty Chemicals,3615703552,10.5,29.3,5.3,20.2,10.8,1.75,4.9,7,1.2,3.3
+1,TP,https://www.tradingview.com/symbols/TP/,False,True,BASING,4,9.03,12.14,6.1,-25.6,1.59,31.9,1,Technology,Software - Infrastructure,115334232,90.3,522.8,13.4,15.3,12.0,,1.6,8,4.0,4.0
+2,BB,https://www.tradingview.com/symbols/BB/,False,True,BASING,4,14.34,14.88,7.46,-3.6,1.65,36.8,1,Technology,Software - Infrastructure,8374876672,15.4,50.0,13.5,110.3,60.8,3.0,2.8,7,4.1,3.9
+3,IOT,https://www.tradingview.com/symbols/IOT/,False,True,BASING,4,44.67,45.32,31.47,-1.4,0.66,31.1,1,Technology,Software - Infrastructure,26243614720,30.1,800.1,6.9,203.0,48.1,1.52,6.0,9,1.7,3.8
+4,HNI,https://www.tradingview.com/symbols/HNI/,False,True,BASING,4,49.3,52.58,37.39,-6.2,0.56,35.6,1,Consumer Cyclical,"Furnishings, Fixtures & Appliances",3563074560,132.9,39.8,1.0,164.3,10.5,1.0,7.8,9,1.4,3.7
+5,NUE,https://www.tradingview.com/symbols/NUE/,False,True,BASING,4,273.97,287.1,213.65,-4.6,0.52,17.9,1,Basic Materials,Steel,61627957248,32.0,120.5,9.3,17.5,10.9,1.47,3.6,9,1.3,3.7
+6,J,https://www.tradingview.com/symbols/J/,False,True,BASING,4,142.7,161.62,123.87,-11.7,0.63,26.7,1,Industrials,Engineering & Construction,16553240576,49.4,51.8,2.4,42.5,15.1,,3.6,8,1.6,3.6
+7,RS,https://www.tradingview.com/symbols/RS/,False,True,BASING,4,407.01,453.56,365.55,-10.3,0.54,13.7,1,Basic Materials,Steel,20733868032,42.8,118.4,6.4,19.1,14.0,2.56,4.3,8,1.4,3.5
+8,GRMN,https://www.tradingview.com/symbols/GRMN/,False,True,BASING,4,285.51,311.88,233.07,-8.5,0.61,16.7,1,Technology,Scientific & Technical Instruments,55016435712,12.2,34.6,25.6,27.6,24.9,2.44,5.6,7,1.5,3.4
+9,TREX,https://www.tradingview.com/symbols/TREX/,False,True,BASING,4,49.14,60.21,41.7,-18.4,0.48,33.6,1,Industrials,Building Products & Equipment,4910899200,26.0,7.5,13.9,28.4,23.5,1.65,5.5,7,1.2,3.3
+10,MSGE,https://www.tradingview.com/symbols/MSGE/,False,True,BASING,4,79.27,90.41,72.92,-12.3,0.48,13.7,1,Communication Services,Entertainment,3759470336,37.2,,8.6,39.0,29.9,,4.2,7,1.2,3.3
+11,AVNT,https://www.tradingview.com/symbols/AVNT/,False,True,BASING,4,39.15,48.76,34.49,-19.7,0.54,28.8,1,Basic Materials,Specialty Chemicals,3591849728,10.5,29.3,5.3,20.1,10.7,1.75,4.9,7,1.4,3.3
