@@ -1,11 +1,11 @@
 Rank,Ticker,Chart,hh,hl,trend_structure,trend_score,current_price,high_6m,low_6m,pct_from_6m_high,RVOL,Velocity %,momentum_score,sector,industry,market_cap,rev_growth_pct,earnings_growth_pct,profit_margin_pct,trailing_pe,forward_pe,analyst_rec,short_ratio,fund_score,rvol_score,composite
-1,CBNA,https://www.tradingview.com/symbols/CBNA/,True,True,STRONG UPTREND,8,46.98,54.11,40.23,-13.2,1.49,41.0,1.0,Financial Services,Banks - Regional,308274144,68.7,132.3,43.9,10.0,10.4,,5.8,9,3.7,5.6
+1,CBNA,https://www.tradingview.com/symbols/CBNA/,True,True,STRONG UPTREND,8,46.98,54.11,40.23,-13.2,1.49,41.0,1.0,Financial Services,Banks - Regional,308274144,68.7,132.3,43.9,9.4,10.4,,5.8,9,3.7,5.6
 2,TCI,https://www.tradingview.com/symbols/TCI/,True,True,STRONG UPTREND,8,43.32,51.73,34.44,-16.3,2.04,31.5,1.0,Real Estate,Real Estate Services,380088160,8.3,,14.1,52.2,,,1.3,5,5.1,5.1
 3,RLGT,https://www.tradingview.com/symbols/RLGT/,True,True,STRONG UPTREND,8,9.37,10.47,8.05,-10.5,1.1,18.1,1.0,Industrials,Integrated Freight & Logistics,440199072,23.4,374.2,2.4,18.7,15.9,,3.9,7,2.8,5.0
 4,TONT,https://www.tradingview.com/symbols/TONT/,True,True,STRONG UPTREND,10,12.5,12.5,10.78,0.0,0.03,5.6,1.0,Financial Services,Shell Companies,141106176,,,,96.2,,,6.8,5,1.0,5.0
 5,INFU,https://www.tradingview.com/symbols/INFU/,True,True,STRONG UPTREND,8,14.23,15.49,8.69,-8.1,0.76,97.0,1.9,Healthcare,Medical Devices,285076512,3.0,36.4,6.5,32.3,25.4,,3.0,6,1.9,4.9
 6,CIX,https://www.tradingview.com/symbols/CIX/,True,True,STRONG UPTREND,8,36.15,54.26,24.19,-33.4,0.64,112.0,2.2,Industrials,Security & Protection Services,445970176,10.1,26.7,14.0,19.2,,,3.7,6,1.6,4.9
-7,SGU,https://www.tradingview.com/symbols/SGU/,True,True,STRONG UPTREND,8,12.65,13.5,12.11,-6.3,1.24,9.0,1.0,Energy,Oil & Gas Refining & Marketing,414922688,18.5,,5.7,4.5,14.4,,3.5,6,3.1,4.9
+7,SGU,https://www.tradingview.com/symbols/SGU/,True,True,STRONG UPTREND,8,12.65,13.5,12.11,-6.3,1.24,9.0,1.0,Energy,Oil & Gas Refining & Marketing,414922688,18.5,,5.7,4.4,14.4,,3.5,6,3.1,4.9
 8,FMBM,https://www.tradingview.com/symbols/FMBM/,True,True,STRONG UPTREND,8,40.29,48.9,35.66,-17.6,1.41,39.4,1.0,Financial Services,Banks - Regional,144616160,7.9,-9.8,24.6,10.2,,,0.2,5,3.5,4.8
 9,EVI,https://www.tradingview.com/symbols/EVI/,True,True,STRONG UPTREND,8,17.18,24.0,12.75,-28.4,0.67,68.1,1.4,Industrials,Industrial Distribution,252210128,4.3,118.2,2.2,28.2,15.6,,1.5,6,1.7,4.7
 10,CHPT,https://www.tradingview.com/symbols/CHPT/,True,True,STRONG UPTREND,8,11.21,13.7,5.07,-18.2,0.76,145.7,2.9,Consumer Cyclical,Specialty Retail,333340704,14.3,,-33.1,,-14.6,3.0,3.6,4,1.9,4.7
